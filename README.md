@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Just-Aziz
 - 👀 Building new impactful products. 
-- 📫 How to reach me : WhatsApp: +213549323193
+- 📫 How to reach me : https://www.linkedin.com/in/abdelaziz-slimani
 - 😄 Pronouns: He/Him
 
 <!---

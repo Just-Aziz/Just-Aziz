@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @Just-Aziz
-- 👀 Building new impactful products. 
-- 📫 How to reach me : https://www.linkedin.com/in/abdelaziz-slimani
+- 👀 Building new impactful products.
 - 😄 Pronouns: He/Him
 
 <!---
